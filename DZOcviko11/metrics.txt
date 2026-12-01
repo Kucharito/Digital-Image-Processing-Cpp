@@ -1,0 +1,10 @@
+Input: images/engine.png
+Size: 640 x 480
+Thresholds (normalized 0..255): low=30, high=70
+Gradient maximum: 122.977
+Thinned maximum: 122.977
+Nonzero gradient pixels: 301509
+Nonzero thinned pixels: 94625
+Strong pixels: 5187
+Weak candidate pixels: 11044
+Final edge pixels: 7878

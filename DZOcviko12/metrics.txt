@@ -1,0 +1,6 @@
+Input: images/input.png
+Image size: 320 x 240
+Angles: 0..179 degrees, step 1 degree
+Sinogram size (angles x detectors): 180 x 240
+Raw projection range: 0 .. 6295
+Raw backprojection range: 0 .. 559983

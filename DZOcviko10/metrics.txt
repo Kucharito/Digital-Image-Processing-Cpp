@@ -1,0 +1,9 @@
+Input: images/engine.png
+Size: 640 x 480
+Threshold (normalized 0..255): 40
+Maximum first-derivative response: 166.50826
+Maximum absolute Laplacian: 245
+Maximum Sobel response: 882.83636
+First-derivative edge pixels: 16642
+Laplacian zero-crossing pixels: 8205
+Sobel edge pixels: 27377
